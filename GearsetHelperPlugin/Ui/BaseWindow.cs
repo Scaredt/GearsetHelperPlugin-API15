@@ -22,7 +22,7 @@ using Dalamud.Bindings.ImGui;
 
 using Lumina.Excel.Sheets;
 
-using DStatus = Dalamud.Game.ClientState.Statuses.Status;
+using DStatus = Dalamud.Game.ClientState.Statuses.IStatus;
 
 namespace GearsetHelperPlugin.Ui;
 
