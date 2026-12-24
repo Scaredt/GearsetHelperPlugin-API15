@@ -1,0 +1,16 @@
+[
+  {
+    "Author": "Khloe Leclair",
+    "Name": "Gearset Helper Plugin",
+    "InternalName": "GearsetHelperPlugin",
+    "AssemblyVersion": "2.7.0.1",
+    "Punchline": "Unofficial API 15 update: estimated stats with Examine, and gear export.",
+    "Description": "Unofficial update of Khloe Leclair's plugin. Displays extra information about a character's gearsets when Examine is open, and exports gearsets to Etro or Ariyala.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Scaredt/GearsetHelperPlugin-API15",
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://raw.githubusercontent.com/Scaredt/GearsetHelperPlugin-API15/main/images/icon.png",
+    "DownloadLinkInstall": "https://github.com/Scaredt/GearsetHelperPlugin-API15/releases/download/v2.7.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Scaredt/GearsetHelperPlugin-API15/releases/download/v2.7.0.1/latest.zip"
+  }
+]

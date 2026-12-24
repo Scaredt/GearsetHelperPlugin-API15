@@ -1,6 +1,8 @@
-> **Private update for Dalamud API 15** of [Khloe Leclair's Gearset Helper](https://github.com/KhloeLeclair/GearsetHelperPlugin) (MIT). Not supported by the original author.
+> **Unofficial update for Dalamud API 15** of [Khloe Leclair's Gearset Helper](https://github.com/KhloeLeclair/GearsetHelperPlugin) (MIT). Not supported by the original author.
 >
-> To install: download `latest.zip` from this repository's Releases page, extract it to a folder you will keep, then in game open `/xlsettings` > Experimental > Dev Plugin Locations, add the full path to `GearsetHelperPlugin.dll`, save, and enable it in `/xlplugins`.
+> To install, open `/xlsettings` > Experimental > Custom Plugin Repositories, add the address below, save, then install Gearset Helper from `/xlplugins`.
+>
+> `https://raw.githubusercontent.com/Scaredt/GearsetHelperPlugin-API15/main/repo.json`
 
 ![](images/icon.png)
 
