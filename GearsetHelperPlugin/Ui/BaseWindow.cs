@@ -640,7 +640,7 @@ internal abstract class BaseWindow : IDisposable {
 
 					string url = ExportResponse.Url ?? string.Empty;
 					if (!string.IsNullOrWhiteSpace(url)) {
-						ImGui.InputText(Localization.Localize("gui.url", "URL"), ref url, (uint) url.Length, ImGuiInputTextFlags.AutoSelectAll | ImGuiInputTextFlags.ReadOnly);
+						ImGui.InputText(Localization.Localize("gui.url", "URL"), ref url, url.Length, ImGuiInputTextFlags.AutoSelectAll | ImGuiInputTextFlags.ReadOnly);
 
 						ImGui.SameLine();
 						ImGui.PushID($"copy-to-clipboard#url");
@@ -665,7 +665,7 @@ internal abstract class BaseWindow : IDisposable {
 
 					string json = ExportResponse.Clipboard ?? string.Empty;
 					if (!string.IsNullOrWhiteSpace(json)) {
-						ImGui.InputTextMultiline(Localization.Localize("gui.json", "JSON"), ref json, (uint) url.Length, Vector2.Zero, ImGuiInputTextFlags.AutoSelectAll | ImGuiInputTextFlags.ReadOnly);
+						ImGui.InputTextMultiline(Localization.Localize("gui.json", "JSON"), ref json, json.Length, Vector2.Zero, ImGuiInputTextFlags.AutoSelectAll | ImGuiInputTextFlags.ReadOnly);
 
 						ImGui.SameLine();
 						ImGui.PushID($"copy-to-clipboard#json");
