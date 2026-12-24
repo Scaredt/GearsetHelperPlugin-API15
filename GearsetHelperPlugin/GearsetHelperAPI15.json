@@ -1,10 +1,10 @@
 {
 	"Author": "Khloe Leclair",
-	"Name": "Gearset Helper Plugin",
+	"Name": "Gearset Helper (API 15)",
 	"Punchline": "Display estimated stats with Examine, and export gear to Etro/Ariyala.",
 	"Description": "Displays extra information about a character's gearsets when Examine is open, and makes it easy to export gearsets to Etro or Ariyala.",
 	"RepoUrl": "https://github.com/Scaredt/GearsetHelperPlugin-API15",
-	"InternalName": "GearsetHelperPlugin",
+	"InternalName": "GearsetHelperAPI15",
 	"ApplicableVersion": "any",
 	"Tags": [
 		"UI",

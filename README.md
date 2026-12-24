@@ -1,6 +1,6 @@
 > **Unofficial update for Dalamud API 15** of [Khloe Leclair's Gearset Helper](https://github.com/KhloeLeclair/GearsetHelperPlugin) (MIT). Not supported by the original author.
 >
-> To install, open `/xlsettings` > Experimental > Custom Plugin Repositories, add the address below, save, then install Gearset Helper from `/xlplugins`.
+> To install, open `/xlsettings` > Experimental > Custom Plugin Repositories, add the address below, save, then install **Gearset Helper (API 15)** from `/xlplugins`.
 >
 > `https://raw.githubusercontent.com/Scaredt/GearsetHelperPlugin-API15/main/repo.json`
 
