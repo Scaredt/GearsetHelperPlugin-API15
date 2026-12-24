@@ -48,7 +48,7 @@ internal class ExamineWindow : BaseWindow {
 			return;
 		}
 
-		var examineAddon = (AtkUnitBase*) Ui.Plugin.GameGui.GetAddonByName("CharacterInspect", 1);
+		var examineAddon = (AtkUnitBase*) Ui.Plugin.GameGui.GetAddonByName("CharacterInspect", 1).Address;
 		if (examineAddon == null || !examineAddon->IsVisible) {
 			CachedSet = null;
 			SelectedFood = null;
@@ -81,7 +81,7 @@ internal class ExamineWindow : BaseWindow {
 	protected override unsafe IPlayerCharacter? GetActor() {
 		// TODO: Rewrite this entire method, and probably factor it out.
 
-		var examineAddon = (AtkUnitBase*) Ui.Plugin.GameGui.GetAddonByName("CharacterInspect", 1);
+		var examineAddon = (AtkUnitBase*) Ui.Plugin.GameGui.GetAddonByName("CharacterInspect", 1).Address;
 		if (examineAddon == null || !examineAddon->IsVisible)
 			return null;
 

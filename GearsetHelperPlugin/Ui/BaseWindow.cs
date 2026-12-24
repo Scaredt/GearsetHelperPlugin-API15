@@ -18,7 +18,7 @@ using FFXIVClientStructs.FFXIV.Client.Game;
 
 using GearsetHelperPlugin.Models;
 
-using ImGuiNET;
+using Dalamud.Bindings.ImGui;
 
 using Lumina.Excel.Sheets;
 
@@ -512,7 +512,7 @@ internal abstract class BaseWindow : IDisposable {
 
 					ImGui.SetCursorPosX(oldPos.X);
 					ImGui.SetCursorPosY(oldPos.Y + (size.Y - height) / 2);
-					ImGui.Image(image.ImGuiHandle, new Vector2(width, height));
+					ImGui.Image(image.Handle, new Vector2(width, height));
 				}
 
 				ImGui.SetCursorPosX(oldPos.X + width + 2 * padX);
@@ -895,7 +895,7 @@ internal abstract class BaseWindow : IDisposable {
 						ImGui.TableSetColumnIndex(1);
 
 						if (icon != null) {
-							ImGui.Image(icon.ImGuiHandle, new Vector2(height, height));
+							ImGui.Image(icon.Handle, new Vector2(height, height));
 							ImGui.SameLine();
 							ImGui.SetCursorPosY(ImGui.GetCursorPosY() + (height - ImGui.GetFontSize()) / 2);
 						}
@@ -938,7 +938,7 @@ internal abstract class BaseWindow : IDisposable {
 					var icon = GetIcon(item, rawItem.HighQuality)?.GetWrapOrEmpty();
 					int height = icon is null ? 0 : Math.Min(icon.Height, (int) (32 * scale));
 					if (icon != null) {
-						ImGui.Image(icon.ImGuiHandle, new Vector2(height, height));
+						ImGui.Image(icon.Handle, new Vector2(height, height));
 						ImGui.SameLine();
 						ImGui.SetCursorPosY(ImGui.GetCursorPosY() + (height - ImGui.GetFontSize()) / 2);
 					}

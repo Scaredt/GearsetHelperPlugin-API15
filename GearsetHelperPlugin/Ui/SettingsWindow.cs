@@ -6,7 +6,7 @@ using Dalamud;
 using Dalamud.Interface.Colors;
 using Dalamud.Interface.Windowing;
 
-using ImGuiNET;
+using Dalamud.Bindings.ImGui;
 
 namespace GearsetHelperPlugin.Ui;
 

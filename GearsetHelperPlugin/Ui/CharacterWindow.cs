@@ -33,7 +33,7 @@ internal class CharacterWindow : BaseWindow {
 			return;
 		}
 
-		var charAddon = (AtkUnitBase*) Ui.Plugin.GameGui.GetAddonByName("Character", 1);
+		var charAddon = (AtkUnitBase*) Ui.Plugin.GameGui.GetAddonByName("Character", 1).Address;
 		if (charAddon is null || !charAddon->IsVisible) {
 			SelectedFood = null;
 			SelectedMedicine = null;
@@ -65,7 +65,7 @@ internal class CharacterWindow : BaseWindow {
 
 	protected override unsafe IPlayerCharacter? GetActor() {
 		// The local player is easy to deal with.
-		return Ui.Plugin.ClientState.LocalPlayer;
+		return Ui.Plugin.ObjectTable.LocalPlayer;
 	}
 
 }

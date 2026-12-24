@@ -1,0 +1,39 @@
+name: Build
+
+on:
+  push:
+    branches: [main, api15]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - name: Download Dalamud
+        shell: pwsh
+        run: |
+          Invoke-WebRequest https://goatcorp.github.io/dalamud-distrib/latest.zip -OutFile dalamud.zip
+          Expand-Archive dalamud.zip "$env:APPDATA\XIVLauncher\addon\Hooks\dev"
+      - name: Build
+        run: dotnet build GearsetHelperPlugin/GearsetHelperPlugin.csproj -c Release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GearsetHelperPlugin
+          path: GearsetHelperPlugin/bin/**/GearsetHelperPlugin/latest.zip
+          if-no-files-found: error
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $zip = (Get-ChildItem GearsetHelperPlugin/bin -Recurse -Filter latest.zip | Select-Object -First 1).FullName
+          gh release create $env:GITHUB_REF_NAME $zip --title $env:GITHUB_REF_NAME --notes "Gearset Helper for Dalamud API 15." --repo $env:GITHUB_REPOSITORY
